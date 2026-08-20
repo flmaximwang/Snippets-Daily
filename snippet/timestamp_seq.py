@@ -2,10 +2,10 @@
 """Generate an equally-spaced time sequence starting from a given time node.
 
 Usage:
-    gen_time_sequence 2026-08-20T10:04:54               # default interval 10m, 10 nodes
-    gen_time_sequence 2026-08-20T10:04:54 --interval 2h
-    gen_time_sequence 2026-08-20T10:04:54 --interval 15m --num 5
-    gen_time_sequence 2026-08-20T10:04:54 --interval 1d --num 7 -h  # help
+    timestamp_seq.py 2026-08-20T10:04:54               # default interval 10m, 10 nodes
+    timestamp_seq.py 2026-08-20T10:04:54 --interval 2h
+    timestamp_seq.py 2026-08-20T10:04:54 --interval 15m --num 5
+    timestamp_seq.py 2026-08-20T10:04:54 --interval 1d --num 7 -h  # help
 """
 
 import argparse
